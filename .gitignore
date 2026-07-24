@@ -31,3 +31,10 @@ proxy_test.jpg
 
 # Trae
 .trae/
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
